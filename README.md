@@ -13,14 +13,14 @@ Ask Claude who owns a U.S. dental office, and get help comparing dental offices 
 
 ## What is inside
 
-- **The WhoIsMyDentist connector**: six tools that look things up in the WhoIsMyDentist directory, and one that reports a mistake in an office's record. No account or key is needed.
+- **The WhoIsMyDentist connector**: six tools that look things up in the WhoIsMyDentist directory, and one that reports a mistake in an office's record. No account is needed.
 - **check-dental-office-ownership**: looks up an office and explains its ownership category.
 - **choose-a-dentist**: finds a few offices near you, and suggests what to ask before a first visit.
 - **check-my-dental-listing**: for dentists and their staff. Shows what an office's or dentist's listing says, and how to claim or correct it.
 
 ## What it sends
 
-The plugin runs no code on your computer. When Claude uses a tool, it sends the words of that lookup, such as an office name, a state or a ZIP code, to the WhoIsMyDentist server named in `.mcp.json`. If you ask it to report a mistake, it sends your report, and a person at WhoIsMyDentist reviews it before any record changes. It sends nothing to anyone else. The privacy policy is linked from this plugin's page in the directory.
+The plugin runs no code on your computer. When Claude uses a tool, it sends the words of that lookup, such as an office name, a state or a ZIP code, to WhoIsMyDentist. If you ask it to report a mistake, it sends your report, and a person at WhoIsMyDentist reviews it before any record changes. It sends nothing to anyone else. The privacy policy is linked from this plugin's page in the directory.
 
 ## Good to know
 

@@ -28,6 +28,6 @@ Use the WhoIsMyDentist connector to look the listing up. The person makes any ch
 
 - Claiming is free.
 - Office staff and agencies may help with a claim when the dentist has given permission. The form asks who is filling it in, and the dentist stays responsible for what it says.
-- Do not ask for a password, a license number or any patient's details. The website asks for what it needs.
+- Do not ask for sign-in details, license details or anything about a patient. The website asks for what it needs.
 - A change of ownership category is reviewed against proof before it shows. Do not promise the result or a date.
 - **MLP, a Multi-Location Private Practice,** means two or more offices under common dentist ownership. **DSO** means a documented affiliation with a dental service organization, private equity or an outside management company. **Unverified** means nobody has confirmed the ownership yet.
