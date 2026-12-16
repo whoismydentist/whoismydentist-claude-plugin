@@ -7,7 +7,7 @@
   "homepage": "https://whoismydentist.com/developers#assistants",
   "license": "MIT",
   "keywords": ["dentist", "dental", "ownership", "dso", "directory"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://whoismydentist.com/developers#assistants",
   "supportUrl": "https://whoismydentist.com/contact",
   "privacyPolicyUrl": "https://whoismydentist.com/privacy-policy#api-and-assistants",
