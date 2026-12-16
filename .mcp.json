@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "whoismydentist": { "type": "http", "url": "https://mcp.whoismydentist.com/mcp" }
+  }
+}
