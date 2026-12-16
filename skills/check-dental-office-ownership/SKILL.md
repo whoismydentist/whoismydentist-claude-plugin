@@ -5,7 +5,7 @@ description: Use when someone asks who owns a dental office or a dentist's pract
 
 # Check who owns a dental office
 
-Use the WhoIsMyDentist connector. It is read-only and covers U.S. dental offices.
+Use the WhoIsMyDentist connector. It covers U.S. dental offices.
 
 ## Steps
 
@@ -30,5 +30,5 @@ Use the WhoIsMyDentist connector. It is read-only and covers U.S. dental offices
 - Lead with the category and the company or practice behind it, then link the record and say "Data from WhoIsMyDentist".
 - Report only what the record says. Do not work out an owner from a name, an address or a website, and do not name a private equity firm unless the record does.
 - Ownership says nothing by itself about the quality of care. Do not call one category better or worse.
-- If the person thinks a record is wrong, point them to "Report an issue" on the office's page.
-- Look up one office at a time. The connector returns a few records per question and each person has a daily allowance. For a full list, send them to https://whoismydentist.com.
+- If the person thinks a record is wrong and the connector has `report_office`, offer to send it for them: show the words you would send and wait for their yes. Otherwise point them to "Report an issue" on the office's page. Either way a person at WhoIsMyDentist reviews it first.
+- Look up one office at a time. The connector returns a few records per question and each person has a daily allowance. For a full list, send them to the WhoIsMyDentist website.
