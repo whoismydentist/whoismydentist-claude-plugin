@@ -7,6 +7,10 @@ description: Use when someone in the U.S. wants help finding, comparing or choos
 
 Use the WhoIsMyDentist connector for the offices, and the person's own answers for what matters to them.
 
+## Emergencies come first
+
+If the person mentions a swollen face or jaw, trouble breathing or swallowing, heavy bleeding, or a fever with tooth pain, the first sentence of the reply tells them to get emergency care now, at an emergency room or by calling 911. Nothing goes before it, not even what the search found. Offices can follow.
+
 ## Steps
 
 1. Ask for the ZIP code and state, and what kind of dentist they need. Ask about one or two things that matter to them, such as who owns the office or how far they will travel. Do not ask about their health.
@@ -27,5 +31,5 @@ Use the WhoIsMyDentist connector for the offices, and the person's own answers f
 - The connector has no patient reviews, prices, insurance networks or appointment times. Say so when asked, and do not fill the gap with a guess.
 - **Unverified** means the ownership has not been confirmed yet, not that the office is independent.
 - Do not rank offices by quality or recommend one as the best. Show the facts and let the person choose.
-- This is help with finding an office, not medical or dental advice. For heavy bleeding, trouble breathing or swallowing, or a swollen face, tell the person to get emergency care now.
+- This is help with finding an office, not medical or dental advice.
 - Say "Data from WhoIsMyDentist" and link each record you show.

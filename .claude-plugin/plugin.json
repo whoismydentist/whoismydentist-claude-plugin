@@ -1,14 +1,14 @@
 {
   "name": "whoismydentist",
   "displayName": "WhoIsMyDentist",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find out who owns a U.S. dental office and compare dental offices near you. Looks up records on WhoIsMyDentist and explains what each ownership category means.",
   "author": { "name": "WhoIsMyDentist", "url": "https://whoismydentist.com" },
-  "homepage": "https://whoismydentist.com/developers#assistants",
+  "homepage": "https://whoismydentist.com/ai",
   "license": "MIT",
   "keywords": ["dentist", "dental", "ownership", "dso", "directory"],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://whoismydentist.com/developers#assistants",
+  "documentationUrl": "https://whoismydentist.com/ai",
   "supportUrl": "https://whoismydentist.com/contact",
   "privacyPolicyUrl": "https://whoismydentist.com/privacy-policy#api-and-assistants",
   "termsOfServiceUrl": "https://whoismydentist.com/terms-of-service"
